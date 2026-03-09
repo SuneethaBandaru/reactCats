@@ -1,0 +1,14 @@
+.article {
+  background-color: sandybrown;
+  align-items: center;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+.title {
+  font-size: 1.6rem;
+}
+.content {
+  padding: 16px;
+}

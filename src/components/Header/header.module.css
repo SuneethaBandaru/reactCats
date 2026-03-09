@@ -1,0 +1,16 @@
+.header {
+    background-color: teal;
+    padding: 24px;
+    text-align: center;
+}
+
+.pageTitle {
+    color: white;
+    font-size: 3rem;
+    text-transform: capitalize;
+}
+
+.content {
+    color: gold;
+    
+}
